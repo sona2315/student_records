@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Students</title></head>
+<body>
+    <h2>Student Records</h2>
+    <a href="/add">Add Student</a> |
+    <a href="/search">Search</a>
+    <hr>
+
+    {% for s in students %}
+        <p>{{ s[0] }} | {{ s[1] }} | {{ s[2] }}</p>
+    {% else %}
+        <p>No records found</p>
+    {% endfor %}
+</body>
+</html>
